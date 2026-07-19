@@ -1,0 +1,25 @@
+/* Romper los límites de Starlight */
+.page-full-width .sl-container {
+    max-width: 100% !important;
+    padding: 0 !important;
+}
+
+.page-full-width main {
+    padding: 0 !important;
+}
+
+/* Eliminar el margen superior del contenido */
+.page-full-width .content-panel,
+.page-full-width .sl-markdown-content,
+.page-full-width article {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+/* El iframe no deja espacios */
+.page-full-width iframe {
+    display: block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
